@@ -10,7 +10,7 @@
 * Har du inkluderat rätt bibliotek?
 * Har du rätt logik i din kod?
 * För Serial Monitor: Har du rätt baud rate på kort och monitor?
-* Har du problem som är orsakade av att kortet är kopplat till datorn när den körs? (Seriell kommunikation, strömförsörjning osv)
+* Har du problem som är orsakade av att kortet är kopplat till datorn när det körs? (Seriell kommunikation, strömförsörjning osv)
 # Hardware
 * Är alla komponenter (inklusive kablar) rätt, och hela?
 * Sitter de på rätt plats?
