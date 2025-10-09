@@ -1,6 +1,6 @@
 # Software/Firmware
 * Är kortet kopplat till datorn?
-* Är det rätt sorts USB-sladd?
+* Är det rätt sorts USB-sladd? WIP: Ta fram guide för hur man kontrollerar
 * Har du installerat och valt rätt board?
 * Har du valt rätt port att kommunicera med?
 * Har du använt rätt processor? (gäller främst Nano)?
