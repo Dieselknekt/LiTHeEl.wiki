@@ -1,3 +1,4 @@
+# Software/Firmware
 * Är kortet kopplat till datorn?
 * Är det rätt sorts USB-sladd?
 * Har du installerat och valt rätt board?
@@ -9,3 +10,11 @@
 * Har du inkluderat rätt bibliotek?
 * Har du rätt logik i din kod?
 * För Serial Monitor: Har du rätt baud rate på kort och monitor?
+* Har du problem som är orsakade av att kortet är kopplat till datorn när den körs? (Seriell kommunikation, strömförsörjning osv)
+# Hardware
+* Är alla komponenter (inklusive kablar) rätt, och hela?
+* Sitter de på rätt plats?
+* Är alla aktiva komponenter strömsatta?
+* Glappar någon kabel eller komponent?
+* Är kopplingsbrädet trasigt?
+* Har du möjlighet att korta ner kablar och ben?
