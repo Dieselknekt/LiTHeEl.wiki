@@ -1,0 +1,11 @@
+* Är kortet kopplat till datorn?
+* Är det rätt sorts USB-sladd?
+* Har du installerat och valt rätt board?
+* Har du valt rätt port att kommunicera med?
+* Har du använt rätt processor? (gäller främst Nano)?
+* Har programmet skrivits till kortet?
+* Har du provat att reboota kortet?
+* Har du rätt version av core installerat?
+* Har du inkluderat rätt bibliotek?
+* Har du rätt logik i din kod?
+* För Serial Monitor: Har du rätt baud rate på kort och monitor?
