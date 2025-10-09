@@ -46,5 +46,5 @@ sudo update-desktop-database /usr/share/applications
 ```
 sudo chown -R $USER:$USER /opt/arduino-ide
 ```
-## Mac/iOS
+## MacOS
 Den hjälp du behöver är bortom vad LiTheEL kan erbjuda. Vaya con dios.
