@@ -12,7 +12,7 @@
 9. När du är klar, torka av spetsen och lägg på lite tenn innan du ställer tillbaka kolven.
 10. Tvätta av eventuella flussrester med isopropanol, om det behövs.
 
-![alt](https://github.com/Dieselknekt/LiTHeEl/blob/main/Soldering.jpg?raw=true)
+![alt](https://github.com/Dieselknekt/LiTHeEl/blob/main/Images/Soldering.jpg?raw=true)
 
 # Hur man olöder
 För alla olödnings-metoder gäller det att akta sig så att man inte tillför för mycket värme.
