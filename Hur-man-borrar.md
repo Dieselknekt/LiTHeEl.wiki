@@ -3,6 +3,8 @@
 * Betongborrar har små "hårdmetallvingar" framtill på borrspetsen, och är ganska trubbiga. Slår sönder snarare än skär.
 * Metallborrar har varken centrerande spets eller vingar, utan en koniskt slipad spets med två skär.
 
+![alt](https://github.com/Dieselknekt/LiTHeEl/blob/main/Images/Borrst%C3%A5l%20med%20text.JPG?raw=true)
+
 Använd rätt borr till rätt ändamål.
 
 # Olika borrverktyg
