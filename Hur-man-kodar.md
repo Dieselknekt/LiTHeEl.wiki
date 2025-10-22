@@ -35,7 +35,15 @@ Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare k
 * Håll det enkelt och simpelt
 * Overloadade funktioner bör göra samma sak, rent konceptuellt
 * Använd Call-by-value när det du kopierar är litet och när du vill vara säker på att din funktion inte ändrar något "permanent".
-* Använd Call-by-reference när funktionen faktiskt ska ändra i datan du skickar med. Om du använder Call-by-reference så förväntas det att datan ändras.
+* Använd Call-by-reference när funktionen faktiskt ska ändra i datan du skickar med. Om du använder Call-by-reference så förväntas det att datan ändras. Använd Call-by-reference när du skickar med en ström till en funktion.
+* Använd Call-by-const-reference när det är för mycket data för att kopiera, men du vill vara säker på att den inte ändras utan bara används.
+* Sträva efter att ha få argument till en funktion. Använd olika datatyper, structs och klasser.
+* Testa strömmar efter att du försökt få dem att ansluta till filer.
+
+# QA-tester
+* När du läser data från en fil, så bör ditt program fungera även om filen är tom.
+* När du hämtar in en int - vad händer om den är negativ? Eller text? Eller tom?
+
 
 # Felsökning och debuging
 WIP
