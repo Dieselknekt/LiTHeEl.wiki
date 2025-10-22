@@ -21,18 +21,25 @@ Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare k
 
 
 # Good Programming Practices (TM)
-Undvik "Magic numbers" - sätt in variabler istället. Enklare att förstå, och framför allt att ändra.
-Kontrollera indata
-Defensiv programmering
-Moduler och modularitet
-Minska beroenden mellan moduler
-Återanvänd kod genom bibliotek och funktioner.
-Infoga test både för drift och för felsökning
-Låt andra se koden för feedback
-"Make it work, make it right, make it fast"
-Duplicera inte kod om du inte absolut måste
-Ta inte in framtida funktioner och logik innan de behövs
-Håll det enkelt och simpelt
+* Undvik "Magic numbers" - sätt in variabler istället. Enklare att förstå, och framför allt att ändra.
+* Kontrollera indata
+* Defensiv programmering
+* Moduler och modularitet
+* Minska beroenden mellan moduler
+* Återanvänd kod genom bibliotek och funktioner.
+* Infoga test både för drift och för felsökning
+* Låt andra se koden för feedback
+* "Make it work, make it right, make it fast"
+* Duplicera inte kod om du inte absolut måste
+* Ta inte in framtida funktioner och logik innan de behövs
+* Håll det enkelt och simpelt
+* Overloadade funktioner bör göra samma sak, rent konceptuellt
+* Använd Call-by-value när det du kopierar är litet och när du vill vara säker på att din funktion inte ändrar något "permanent".
+* Använd Call-by-reference när funktionen faktiskt ska ändra i datan du skickar med. Om du använder Call-by-reference så förväntas det att datan ändras.
 
 # Felsökning och debuging
 WIP
+* Compilation errors
+* Link errors
+* Run time errors
+* Logic errors
