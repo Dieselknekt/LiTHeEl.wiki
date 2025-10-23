@@ -7,3 +7,6 @@ WIP
 # Hur man printar
 
 # Filament och filamenthantering
+## Olika sorters filament
+
+## Hantering, märkning och förvaring
