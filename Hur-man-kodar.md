@@ -10,7 +10,7 @@ WIP
 
 
 # Du kodar alltid i grupp - skriv förståelig och läsbar kod
-Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare kommer du att gå tillbaka till kod du har skrivit tidigare, och behöva förstå den igen. Därför är det alltid värt att skriva kod som är lätt att förstå även för någon som inte suttit med den non-stop de senaste 6 timmarna.
+Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare kommer du att gå tillbaka till kod du har skrivit tidigare, och behöver då förstå den igen. Därför är det alltid värt att skriva kod som är lätt att förstå även för någon som inte suttit med den non-stop de senaste 6 timmarna. Det är ofta lätt att tänka att "jag slänger ihop något nu och så snyggar jag till det senare" - det kommer aldrig att hända. Ingen har någonsin vaknat upp en lördag och tänkt att "idag vill jag spendera ett par timmar med att byta ut variabelnamn på gammal kod". Skriv så rätt som möjligt direkt, annars skapar du bara mer arbete åt dig själv i framtiden.
 
 1. Kommentera koden, och förklara *varför* koden gör någonting. Vad programmet gör framgår av koden, varför framgår av kommentaren.
 2. Var konsekvent med indentering, formatering och namngivning - välj en stil, och håll dig till den.
