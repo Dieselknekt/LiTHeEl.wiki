@@ -43,9 +43,11 @@ Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare k
 # QA-tester
 * När du läser data från en fil, så bör ditt program fungera även om filen är tom.
 * När du hämtar in en int - vad händer om den är negativ? Eller text? Eller tom?
+* Vad händer om ett större värde matas in än vad programmet hade tänkt hantera?
 
 
-# Felsökning och debuging
+
+# Felsökning och debugging
 WIP
 * Compilation errors
 * Link errors
