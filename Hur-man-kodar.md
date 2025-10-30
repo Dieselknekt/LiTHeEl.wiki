@@ -17,7 +17,7 @@ Du programmerar alltid i grupp, även när du kodar själv. Förr eller senare k
 3. Ha långa och tydliga namn på variabler och funktioner. "noOfBInS" säger ingenting, men "numberOfBooksInShelf" är tydligt. Vi har autofill nu, finns ingen mening med att korta ner namn i onödan. Ett "i" för en for-loop kan väl vara okej.
 4. Det finns inget egensyfte i att ha så få rader kod som möjligt. Kod som komprimeras för sakens skull på bekostnad av läsbarhet är dålig.
 5. Undvik komplexa funktioner - hellre flera små funktioner än en gigantisk.
-6. Undvik långa if-statements och switch-statements. Undvik också att nesta dem i många nivåer. 
+6. Undvik långa if-statements och switch-statements. Undvik också att nesta dem i många nivåer. Vissa har riktlinjen att man har max tre nivåer, senast då är det dags att skicka datan till en annan funktion istället.
 
 
 # Good Programming Practices (TM)
