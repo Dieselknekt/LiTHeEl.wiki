@@ -15,6 +15,7 @@ Exakt hur det går till skiljer sig lite mellan olika program, men här är ett 
 Olika gratis(ish) program och hemsidor som du kan använda är:
 
 * Autodesk Fusion (du har tillgång via LiU)
+* Autodesk Inventor
 * SketchUp
 * Blender
 * TinkerCAD
