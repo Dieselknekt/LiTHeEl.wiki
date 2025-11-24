@@ -30,7 +30,7 @@ Exempel: "float& z", Se Call-by-reference nedan.
 
 Vi har alltså lärt oss hur man skriver en adress-variabel  - sätt en asterisk * efter datatypen - och vi har lärt oss hur man hittar adressen för en given variabel - sätt ampersand framför variabelnamnet. Det sista vi ska göra nu är att lära oss dereferencing.
 
-# Dereferencing  - använda adresser för att hämta värden
+## Dereferencing  - använda adresser för att hämta värden
 Ibland vill vi använda pekare för att ha grepp om adresserna vi använder, och ibland är vi intresserade av de värden och den data som lagras på adresserna. Om vi fortsätter med exemplen vi har använt hitintills, så lagrar "test" adressen för variabeln x:
 
 `test är 0x1234FEDA`
