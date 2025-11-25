@@ -24,3 +24,4 @@
 * Glappar någon kabel eller komponent?
 * Är kopplingsbrädet trasigt?
 * Har du möjlighet att korta ner kablar och ben?
+* Ingångar och styrsignaler som fyller en särskild nivå när de är låga/jordade MÅSTE VARA JORDADE. De kan inte lämnas okopplade!
