@@ -16,6 +16,7 @@
 
 # Hardware
 * Är alla komponenter (inklusive kablar) rätt, och hela?
+* Har du kontrollerat komponenten genom att titta efter märkningar, kontrollmäta eller genom att testa?
 * Sitter de på rätt plats?
 * Är alla aktiva komponenter strömsatta?
 * Glappar någon kabel eller komponent?
