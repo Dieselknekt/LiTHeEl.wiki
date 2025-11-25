@@ -1,4 +1,4 @@
-# Software/Firmware
+# Software/Firmware, mikroprocessorer
 * Är kortet kopplat till datorn?
 * Är det rätt sorts USB-sladd? WIP: Ta fram guide för hur man kontrollerar
 * Har du installerat och valt rätt board?
