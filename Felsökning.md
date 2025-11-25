@@ -16,6 +16,8 @@
 
 # Hardware
 * Är alla komponenter (inklusive kablar) rätt, och hela?
+* Lita inte på att du håller rätt komponent i handen bara för att du tog upp den från en uppmärkt låda!
+* Lita inte på att komponenten du håller i handen är hel och fungerande bara för att den låg i lådan!
 * Har du kontrollerat komponenten genom att titta efter märkningar, kontrollmäta eller genom att testa?
 * Sitter de på rätt plats?
 * Är alla aktiva komponenter strömsatta?
