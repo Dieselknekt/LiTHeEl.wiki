@@ -28,3 +28,4 @@
 
 # Specifik laborationsutrustning
 * Kopplingsdosor TP4027 med 8 strömbrytare - HIGH/1/ON är NEDÅT, inte uppåt.
+* Utgångarna på dosans nedre rad motsvarar brytarna. Utgångarna på dosans övre rad motsvarar, räknat från vänster - vänster återfjädrande brytare uppe, vänster återfjädrande brytare nere, mystisk mittenutgång, höger återfjädrande brytare uppe, höger återfjädrande brytare nere
