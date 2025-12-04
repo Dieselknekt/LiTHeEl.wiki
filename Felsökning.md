@@ -15,6 +15,8 @@
     * När du laddar över programmet och Arduino IDE visar "Connecting...", håll ner BOOT, tryck kort på EN, vänta ungefär en sekund, släpp upp -BOOT.
 
 # Hardware
+* Har du rätt matningsspänning, referensspänning och in-spänning? Är de åtskiljda och kopplade till rätt platser?
+* Har du gemensam jord?
 * Är alla komponenter (inklusive kablar) rätt, och hela?
 * Lita inte på att du håller rätt komponent i handen bara för att du tog upp den från en uppmärkt låda!
 * Lita inte på att komponenten du håller i handen är hel och fungerande bara för att den låg i lådan!
