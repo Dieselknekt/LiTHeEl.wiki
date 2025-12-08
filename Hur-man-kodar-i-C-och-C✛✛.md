@@ -9,7 +9,7 @@ char* hej betyder att hej är en char-adress.
 
 Pekare är helt vanliga variabler, men de innehåller adresser istället för vanliga värden.
 
-C++: Det går att göra pekare för klasser också. Ange bara klassens namn istället för datatypen, till exempel:
+Det går att göra pekare för structs och klasser också. Ange bara structens/klassens namn istället för datatypen, till exempel:
 
 'testklass* p; = pekare p, som kan peka på adresser för klassen testklass.'
 
@@ -117,7 +117,9 @@ C++ har:
 
 C++ är också striktare med typer, och har egna minnesregler för automatisk städning.
 
-
+# Klasser
+* Good programming practice: Skriv klassers värden och data som privata variabler, och skapa sedan publika funktioner som kan manipulera dem.
+* Det begränsar hur variablerna kan ändras och tillåter mer flexibilitet.
 
 # C#
 C# (C-Sharp) är ett helt separat språk från C och C++, och har ingenting särskilt gemensamt med de båda äldre språken.
