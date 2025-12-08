@@ -110,6 +110,7 @@ Observera att call-by-reference bara är möjligt i C++, inte i C!
 * Const
 * Static
 * New
+* Virtual
 
 # Specifikt för C++
 ## Skillnader mellan C och C++
