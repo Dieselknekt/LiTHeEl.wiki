@@ -9,6 +9,10 @@ char* hej betyder att hej är en char-adress.
 
 Pekare är helt vanliga variabler, men de innehåller adresser istället för vanliga värden.
 
+C++: Det går att göra pekare för klasser också. Ange bara klassens namn istället för datatypen, till exempel:
+
+'testklass* p; = pekare p, som kan peka på adresser för klassen testklass.'
+
 ## Hämta befintliga variablers adresser
 
 Låt oss då säga att vi har en integer, 
