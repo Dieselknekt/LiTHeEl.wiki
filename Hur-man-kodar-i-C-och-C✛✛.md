@@ -106,7 +106,13 @@ I fall 3 är värdet oförändrat trots att vi arbetar direkt med den ursprungli
 
 Observera att call-by-reference bara är möjligt i C++, inte i C!
 
-# Skillnader mellan C och C++
+# Syntax, keywords
+* Const
+* Static
+* New
+
+# Specifikt för C++
+## Skillnader mellan C och C++
 C++ har:
 * Referenser (int&), C har bara pekare (int*)
 * Function overloading - funktioner med olika datatyper för sina parametrar kan ha samma namn (void testfunktion (int start) och void testfunktion (float start) är olika funktioner trots samma namn - C kräver unika namn.
@@ -117,9 +123,8 @@ C++ har:
 
 C++ är också striktare med typer, och har egna minnesregler för automatisk städning.
 
-# Klasser
+## Klasser
 * Good programming practice: Skriv klassers värden och data som privata variabler, och skapa sedan publika funktioner som kan manipulera dem.
 * Det begränsar hur variablerna kan ändras och tillåter mer flexibilitet.
-
 # C#
 C# (C-Sharp) är ett helt separat språk från C och C++, och har ingenting särskilt gemensamt med de båda äldre språken.
