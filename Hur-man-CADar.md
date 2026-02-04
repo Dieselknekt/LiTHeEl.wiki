@@ -1,7 +1,8 @@
 WIP
 
 Sketch - Konturer och former i 2D-plan
-Operationer - Vad vi gör med våra konturer och former (Extrude, revolve, sweep, fillet, chamfer etc)
+Constraints
+Operationer - Vad vi gör med våra konturer och former (Extrude, revolve, sweep, fillet, chamfer, mirror etc)
 Timeline
 
 Printbart, fräsbart, monteringsbart
