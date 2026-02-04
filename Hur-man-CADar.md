@@ -5,3 +5,11 @@ Operationer - Vad vi gör med våra konturer och former (Extrude, revolve etc)
 Timeline
 
 Printbart, fräsbart, monteringsbart
+
+Projektfil, .step, .stl.
+
+Importera komponenter
+
+Skapa ritning
+
+Skapa render
