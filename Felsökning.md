@@ -1,3 +1,8 @@
+# Felsökning, generella principer
+* TIPSEN PÅ DEN HÄR SIDAN ÄR TILL FÖR ATT ANVÄNDAS - OM DU BARA LÄSER IGENOM LISTAN UTAN ATT FAKTISKT KONTROLLERA DET SOM STÅR SÅ KOMMER DU INTE ATT HITTA NÅGRA FEL
+* Isolera felet så långt det går - skapa separata tester för olika delar i ditt system för att se vad som verkar fungera, och vad som inte gör det.
+* När du har avgränsat den felande delen så långt som möjligt - börja med att testa ett "best case scenario", och se vilka funktioner som fungerar och vilka som inte gör det. Arbeta därefter vidare mot ett "worst case scenario", och när felet verkar vara avhjälpt - koppla ihop med resten av systemet igen och testa hela kedjan.
+
 # Software/Firmware, mikroprocessorer
 * Är kortet kopplat till datorn?
 * Är det rätt sorts USB-sladd? WIP: Ta fram guide för hur man kontrollerar
@@ -5,10 +10,11 @@
 * Har du valt rätt port att kommunicera med?
 * Har du använt rätt processor? (gäller främst Nano)?
 * Har programmet skrivits till kortet?
+* Har du rätt flasher?
 * Har du provat att reboota kortet?
 * Har du rätt version av core installerat?
-* Har du inkluderat rätt bibliotek?
-* Har du rätt logik i din kod?
+* Har du installerat och inkluderat rätt bibliotek?
+* Har du rätt logik i din kod? Om möjligt, rita på papper eller simulera
 * För Serial Monitor: Har du rätt baud rate på kort och monitor?
 * Har du problem som är orsakade av att kortet är kopplat till datorn när det körs? (Seriell kommunikation, strömförsörjning osv)
 * ESP 32: Är kortet inställt för att ta emot ett nytt program? 
