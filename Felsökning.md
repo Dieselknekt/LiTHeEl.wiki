@@ -33,6 +33,7 @@
 * Är kopplingsbrädet trasigt?
 * Har du möjlighet att korta ner kablar och ben?
 * Ingångar och styrsignaler som fyller en särskild nivå när de är låga/jordade MÅSTE VARA JORDADE. De kan inte lämnas okopplade!
+* Fysiska strömbrytare kan orsaka så kallad "bounce", alltså att strömbrytaren skickar flera signaler i snabb följd fast du bara slog över den **en** gång. Ta höjd för detta eller använd andra signalkällor.
 
 # Specifik laborationsutrustning
 * Kopplingsdosor TP4027 med 8 strömbrytare - HIGH/1/ON är NEDÅT, inte uppåt.
