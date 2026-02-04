@@ -58,6 +58,28 @@ Bottenplatta?
 # Efterarbete
 
 # Filament och filamenthantering
-## Olika sorters filament
+Det finns en mängd olika sorters filament att välja på, och vilken sorts filament du behöver beror på hur du ska använda din 3D-printade pryl, och vad din skrivare klarar av att skriva ut. Vilken skrivare du har (och vilket munstycke som är monterat) styr vilka filament som du kan skriva ut, och deras olika egenskaper styr vilket filament du faktiskt behöver. Här följer en förteckning över filamentens olika egenskaper:
+
+* Typ (PLA, PETG, ABS, ABA...)
+* Färg/Transparens
+* Tjocklek (1,85mm är vanligast nu, men 2,85mm förekommer också)
+* Tillverkare
+* Kvalitet (vissa filament är uttryckligen gjorda för att bara användas när man printar supports, t.ex.)
+* Kostnad
+
+## Olika filamenttyper
+Här är de filament som kan användas i verkstadens 3D-skrivare ([BambuLab P1S](https://bambulab.com/en-eu/filament/printers/p1s)):
+
+* PLA - Hårt, styvt, sprött. Enkelt att skriva ut, men inte särskilt värmetåligt. Bryts ner av UV, blir sprött över tiden om det ligger i sol och kan mjukna snabbt en solig dag.
+* PETG - Segt, kemikalieresistent. Enkelt att skriva ut, men blir ibland "stringy". Fuktkänslig vid förvaring. Tål regn, och ganska UV-beständig. 
+* TPU - Flexibelt, slitstarkt, gummiliknande. Långsam utskrift och känslig för matning. Mycket fuktkänslig under förvaring. Håller bra för regn, men UV bryter ner elasticiteten.
+* ABS - Slagtåligt, värmetåligt. Kräver varm bädd och helst varm kammare, finns risk för warping vid utskrift. Lite fuktkänslig vid förvaring. Bryts ner snabbt av UV, gulnar och tappar styrka. 
+* ABA - Liknar ABS, men håller bra för både regn och UV. Lämpligt för utomhustillämpningar.
+* PC - Mycket starkt och väldigt värmetåligt. Svårt att skriva ut, kräver hög temperatur i kammaren. Fuktkänslig vid förvaring, kan behöva torkas i ugn innan utskrift. Klarar regn ganska bra, men blir sprött och gult av UV.
+* PC FR - Flamskyddat PC. Väldigt svårt att skriva ut, och väldigt fuktkänsligt vid förvaring. 
+* PVA - Vattenlösligt stödmaterial, extremt fuktkänsligt.
+
+# 3D-printa för mat och drycker
+Det finns filament som är certifierade för att användas för mat och dryck, men alla är inte det. Man behöver också beakta att man behöver behandla ytan efteråt, för att få släta ytor som går att rengöra. "Vanliga" 3D-utskrifter skapar en massa räfflor och små håligheter där bakterier annars samlas. Munstycket som sitter monterat i skrivaren måste också vara gjort av godkända metaller. Till sist måste man också fundera på vilken temperatur som behövs - vissa filament klarar av varm mat och dryck, men andra bara kall.
 
 ## Hantering, märkning och förvaring
